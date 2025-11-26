@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<title>Arkusz 7</title>
+<style>
+
+  .scale {
+    transform: scale(3);
+    transform-origin: top left;
+  }
+
+  .canvas {
+    width: 239px;
+    height: 176px;
+    box-sizing: border-box;
+    border: 2px solid #000;
+    position: relative;
+    font-family: Arial, sans-serif;
+    background: #fff;
+  }
+
+  .nav {
+    position: absolute;
+    left: 4px;
+    right: 4px;
+    top: 4px;
+    height: 28px;
+    border: 1px solid #000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size: 10px;
+    font-weight: bold;
+    background:#fff;
+  }
+
+  .main {
+    position: absolute;
+    left: 4px;
+    right: 4px;
+    top: 38px;
+    bottom: 38px;
+    border: 1px solid #000;
+    box-sizing: border-box;
+    background:#fff;
+  }
+
+
+  .main-label {
+    position: absolute;
+    top: -14px;
+    left: 6px;
+    font-size: 10px;
+    font-weight: bold;
+    background: #fff;
+    padding: 0 2px;
+  }
+
+  .inner {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    top: 12px;
+    height: 86px;
+    border: 1px solid #bbb;
+    display:flex;
+    box-sizing: border-box;
+    background:#fff;
+  }
+
+  .sidebar, .section {
+    width: 50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size: 10px;
+  }
+
+  .sidebar {
+    border-right: 1px solid #bbb;
+  }
+
+  .footer {
+    position: absolute;
+    left: 4px;
+    right: 4px;
+    bottom: 4px;
+    height: 28px;
+    border: 1px solid #000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size: 10px;
+    font-weight: bold;
+    background:#fff;
+  }
+</style>
+</head>
+<body>
+
+<div class="scale">
+  <div class="canvas">
+
+    <div class="nav">Blok nawigacyjny
+        <a href="https://zophex.github.io/Strona/">
+            <h4>powrót</h4>
+        </a>
+    </div>
+
+    <div class="main">
+      <div class="main-label">Blok główny</div>
+
+      <div class="inner">
+        <div class="sidebar">Blok<br>boczny</div>
+        <div class="section">Sekcja</div>
+      </div>
+    </div>
+
+    <div class="footer">Blok stopki</div>
+
+  </div>
+</div>
+
+</body>
+</html>
